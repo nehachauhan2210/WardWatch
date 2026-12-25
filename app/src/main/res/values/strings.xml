@@ -1,3 +1,99 @@
 <resources>
     <string name="app_name">WardWatch</string>
+    <string name="ward_inspection">Ward inspection</string>
+
+    <!-- Login -->
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="hide_password">Hide password</string>
+    <string name="show_password">Show password</string>
+    <string name="sign_in">Sign in</string>
+    <string name="login_footer">Demo account in README\nStays signed in after restart</string>
+
+    <!-- Collection Points -->
+    <string name="collection_points">Collection points</string>
+    <string name="log_out_title">Log out?</string>
+    <string name="log_out_pending_message">%d changes have not been synced. Logging out deletes them from this device.</string>
+    <string name="log_out_cleared_message">Data saved on this device will be cleared.</string>
+    <string name="log_out">Log out</string>
+    <string name="cancel">Cancel</string>
+    <string name="sync_conflict_title">Sync Conflict Detected</string>
+    <string name="sync_conflict_desc">Another inspector updated \'%s\' on the server.</string>
+    <string name="sync_conflict_local">• Your version: %s, %s</string>
+    <string name="sync_conflict_server">• Server version: %s, %s</string>
+    <string name="sync_conflict_prompt">Would you like to keep your local version or take the server\'s version?</string>
+    <string name="keep_mine">Keep Mine</string>
+    <string name="take_servers">Take Server\'s</string>
+    <string name="search_points">Search points</string>
+    <string name="filter_all">All</string>
+    <string name="filter_clean">Clean</string>
+    <string name="filter_overflowing">Overflowing</string>
+    <string name="filter_damaged">Damaged</string>
+    <string name="all_wards">All wards</string>
+    <string name="no_points_found">No collection points found.</string>
+    <string name="pending_sync">Pending sync</string>
+    <string name="nav_list">List</string>
+    <string name="nav_map">Map</string>
+    <string name="mark_dump_zone">Mark a dump zone</string>
+    <string name="sync_now">Sync now</string>
+
+    <!-- Inspection -->
+    <string name="inspection">Inspection</string>
+    <string name="inspection_saved">Inspection saved</string>
+    <string name="status">Status</string>
+    <string name="fill_level">Fill level</string>
+    <string name="photos">Photos</string>
+    <string name="photo_before">Before</string>
+    <string name="photo_after">After</string>
+    <string name="notes">Notes</string>
+    <string name="notes_placeholder">Bin lid broken, waste on road</string>
+    <string name="save_inspection">Save inspection</string>
+    <string name="photos_needed_warning">Both photos are needed before saving.</string>
+    <string name="checked_in_format">Checked in %s · %d m · ±%d m</string>
+    <string name="retake_photo_format">%s · tap to retake</string>
+    <string name="add_photo_format">+ %s</string>
+    <string name="start_inspection">Start inspection</string>
+    <string name="get_within_30m">Get within 30 m to inspect</string>
+
+    <!-- Dump Zone -->
+    <string name="dump_zone_saved">Illegal dump zone saved successfully!</string>
+    <string name="clear_all">Clear all</string>
+    <string name="corners_count_format">%d of 3 corners</string>
+    <string name="corners_ward_format">%d corners · %s</string>
+    <string name="area_format">Area: %,.0f m² (%.2f acres)</string>
+    <string name="perimeter_format">Perimeter: %,.0f m</string>
+    <string name="self_intersecting_error">The boundary crosses itself. Drag a corner to fix it.</string>
+    <string name="tap_map_add_corners">Tap the map to add corners</string>
+    <string name="drag_corner_adjust">Drag a corner to adjust</string>
+    <string name="undo">Undo</string>
+    <string name="save_zone">Save zone</string>
+    <string name="corner_marker_title">Corner #%d</string>
+
+    <!-- Map -->
+    <string name="map">Map</string>
+    <string name="add_test_point">Add test point here</string>
+    <string name="ward_label">Ward: %s</string>
+    <string name="type_status_label">Type: %1$s | Status: %2$s</string>
+
+    <!-- Camera -->
+    <string name="camera_photo_title">%s photo</string>
+    <string name="flip">Flip</string>
+    <string name="flash_on">Flash on</string>
+    <string name="flash_off">Flash off</string>
+    <string name="take_photo_desc">Take photo</string>
+
+    <!-- Permissions -->
+    <string name="location_feature">Location</string>
+    <string name="location_reason_inspection">WardWatch uses it to confirm that you are within 30 m of this point.</string>
+    <string name="location_reason_dump_zone">WardWatch uses it to open the map where you are standing. You can also draw without it.</string>
+    <string name="location_reason_map">WardWatch uses it to show your ward and how far you are from each point.</string>
+    <string name="camera_feature">Camera</string>
+    <string name="camera_reason">WardWatch uses it to take the before and after photos of this inspection.</string>
+    <string name="location_off_title">Location is switched off</string>
+    <string name="turn_on_location">Turn on location</string>
+    <string name="permission_blocked_title">%s permission is blocked</string>
+    <string name="permission_blocked_body">%s Allow it under Permissions in Settings (choose precise location if asked).</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="permission_needed_title">%s permission needed</string>
+    <string name="allow_permission">Allow %s</string>
 </resources>

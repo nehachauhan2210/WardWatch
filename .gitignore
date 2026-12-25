@@ -13,3 +13,13 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Never commit build output, IDE files, logs or secrets
+build/
+.idea/
+*.apk
+*.aab
+*.log
+*.jks
+*.keystore
+.env

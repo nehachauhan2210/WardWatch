@@ -1,0 +1,3 @@
+# Copy the line below into local.properties (git-ignored) and put your own key there.
+# Restrict the key in Google Cloud to package com.ward.watch and your signing SHA-1.
+MAPS_API_KEY=your_google_maps_android_key
